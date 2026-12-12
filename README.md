@@ -9,7 +9,13 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Aaditiya-Reniya&label=Profile%20views&color=2F81F7&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Aaditiya-Reniya&label=Profile%20views&color=2F81F7&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Currently-Solmarkt_☀️-f2cc60?style=for-the-badge" alt="Currently at Solmarkt" />
+  <img src="https://img.shields.io/badge/Based_in-India_🇮🇳-3fb950?style=for-the-badge" alt="India" />
+</p>
+
+<p align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="Terminal intro: whoami, current role, stack and contributions" />
 </p>
 
 ---
@@ -142,13 +148,17 @@ I'm a Full Stack Developer who enjoys turning ideas into practical, working prod
 
 ### 🚀 Featured Projects
 
-| Project | What it is | Tech |
-|---|---|---|
-| **☀️ [Solmarkt](https://github.com/solmarkt2026)** <br/><sub>🔒 Private · Current</sub> | India's B2B solar marketplace for customers, EPC contractors, vendors and installers: RFQs, bidding, procurement, installations and audit logs, serving three portals from one app | Next.js, React, TypeScript, Tailwind, MongoDB |
-| **🌞 [Enerjtic](https://github.com/EnerjticJobs)** <br/><sub>🔒 Private</sub> | Jobs, learning and community platform for India's solar industry, with recruiter tools, Razorpay payments, GST invoices and an admin panel | Next.js, React, MongoDB, Razorpay |
-| **📱 [Enerjtic App](https://github.com/EnerjticJobs)** <br/><sub>🔒 Private</sub> | Android app for Enerjtic: feed, jobs, resume builder, skill tests and admin, in 11 Indian languages | Expo, React Native, EAS |
-| **🔌 Smart Switch** | IoT-based system to control electrical appliances remotely for energy-efficient home automation | IoT, Web |
-| **🧑‍💼 Freelancing Website** | Platform where freelancers create profiles, list services and connect with clients, with auth and project listings | HTML, CSS, JavaScript |
+<p align="center">
+  <a href="https://github.com/solmarkt2026"><img src="./assets/solmarkt.svg" width="49%" alt="Solmarkt" /></a>
+  <a href="https://github.com/EnerjticJobs"><img src="./assets/enerjtic.svg" width="49%" alt="Enerjtic" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/EnerjticJobs"><img src="./assets/enerjtic-app.svg" width="49%" alt="Enerjtic App" /></a>
+  <img src="./assets/smart-switch.svg" width="49%" alt="Smart Switch" />
+</p>
+<p align="center">
+  <img src="./assets/freelancing.svg" width="49%" alt="Freelancing Website" />
+</p>
 
 ---
 
@@ -181,6 +191,10 @@ I'm a Full Stack Developer who enjoys turning ideas into practical, working prod
 ### 📊 GitHub Stats
 
 <p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+</p>
+
+<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aaditiya-Reniya&show_icons=true&hide_border=true&theme=github_dark&count_private=true" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aaditiya-Reniya&layout=compact&hide_border=true&theme=github_dark" alt="Top Languages" />
 </p>
@@ -188,6 +202,8 @@ I'm a Full Stack Developer who enjoys turning ideas into practical, working prod
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Aaditiya-Reniya&hide_border=true&theme=github-dark-blue" alt="GitHub Streak" />
 </p>
+
+---
 
 ### 🐍 Contribution Snake
 
