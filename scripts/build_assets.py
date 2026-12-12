@@ -329,7 +329,7 @@ def education():
         s.add(f'<circle cx="{26+i*20}" cy="21" r="6" fill="{c}"/>')
     # tabs
     tx = 96
-    for name, active in [("education.ts", True), ("skills.ts", False), ("projects.ts", False)]:
+    for name, active in [("education.ts", True)]:
         tw = width(name, "mono", 12.5) + 30
         if active:
             s.add(f'<rect x="{tx}" y="8" width="{tw:.1f}" height="34" rx="8" fill="{BG}"/><rect x="{tx}" y="39" width="{tw:.1f}" height="2" fill="{P3}"/>')
