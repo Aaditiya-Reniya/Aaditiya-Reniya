@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330">
+<defs>
+ <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#2F81F7"/><stop offset="0.5" stop-color="#a371f7"/><stop offset="1" stop-color="#3fb950"/>
+ </linearGradient>
+ <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<rect x="10" y="10" width="840" height="310" rx="14" fill="url(#bd)" opacity="0.35" filter="url(#glow)">
+ <animate attributeName="opacity" values="0.2;0.5;0.2" dur="4s" repeatCount="indefinite"/>
+</rect>
+<rect x="10" y="10" width="840" height="310" rx="14" fill="#0d1117" stroke="url(#bd)" stroke-width="1.5"/>
+<rect x="11" y="11" width="838" height="36" rx="13" fill="#161b22"/>
+<rect x="11" y="34" width="838" height="13" fill="#161b22"/>
+<circle cx="36" cy="29" r="6.5" fill="#ff5f57"/><circle cx="58" cy="29" r="6.5" fill="#febc2e"/><circle cx="80" cy="29" r="6.5" fill="#28c840"/>
+<text x="430.0" y="34" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#8b949e">aaditiya@solmarkt: ~/portfolio</text>
+
+<clipPath id="c0"><rect x="56" y="60" height="26" width="0"><animate attributeName="width" from="0" to="61.7" begin="0.40s" dur="0.50s" fill="freeze"/></rect></clipPath>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.10s" dur="0.01s" fill="freeze"/><text x="30" y="78" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#3fb950" font-weight="bold">❯</text><text x="56" y="78" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#e6edf3" clip-path="url(#c0)">whoami</text></g>
+<text x="56" y="106" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" xml:space="preserve" opacity="0"><tspan fill="#e6edf3" font-weight="bold">Aaditiya Reniya</tspan><tspan fill="#8b949e"> · Full Stack Developer</tspan><animate attributeName="opacity" to="1" begin="1.15s" dur="0.3s" fill="freeze"/></text>
+<clipPath id="c2"><rect x="56" y="116" height="26" width="0"><animate attributeName="width" from="0" to="190.5" begin="1.85s" dur="0.90s" fill="freeze"/></rect></clipPath>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="1.55s" dur="0.01s" fill="freeze"/><text x="30" y="134" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#3fb950" font-weight="bold">❯</text><text x="56" y="134" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#e6edf3" clip-path="url(#c2)">cat current_role.txt</text></g>
+<text x="56" y="162" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" xml:space="preserve" opacity="0"><tspan fill="#e6edf3">☀ Full Stack Developer @ </tspan><tspan fill="#f2cc60" font-weight="bold">Solmarkt</tspan><tspan fill="#8b949e"> — India&#x27;s B2B solar ecosystem</tspan><animate attributeName="opacity" to="1" begin="3.00s" dur="0.3s" fill="freeze"/></text>
+<clipPath id="c4"><rect x="56" y="172" height="26" width="0"><animate attributeName="width" from="0" to="98.5" begin="3.70s" dur="0.50s" fill="freeze"/></rect></clipPath>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="3.40s" dur="0.01s" fill="freeze"/><text x="30" y="190" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#3fb950" font-weight="bold">❯</text><text x="56" y="190" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#e6edf3" clip-path="url(#c4)">ls ./stack</text></g>
+<text x="56" y="218" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" xml:space="preserve" opacity="0"><tspan fill="#e6edf3">next.js  </tspan><tspan fill="#61dafb">react  </tspan><tspan fill="#3178c6">typescript  </tspan><tspan fill="#3fb950">node.js  </tspan><tspan fill="#05998b">fastapi  </tspan><tspan fill="#47a248">mongodb  </tspan><tspan fill="#a371f7">expo</tspan><animate attributeName="opacity" to="1" begin="4.45s" dur="0.3s" fill="freeze"/></text>
+<clipPath id="c6"><rect x="56" y="228" height="26" width="0"><animate attributeName="width" from="0" to="466.5" begin="5.15s" dur="2.25s" fill="freeze"/></rect></clipPath>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="4.85s" dur="0.01s" fill="freeze"/><text x="30" y="246" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#3fb950" font-weight="bold">❯</text><text x="56" y="246" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#e6edf3" clip-path="url(#c6)">git log --author=aaditiya --since=&#x27;1 year&#x27; | wc -l</text></g>
+<text x="56" y="274" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" xml:space="preserve" opacity="0"><tspan fill="#3fb950" font-weight="bold">854+ contributions  ·  370+ merged PRs  🚀</tspan><animate attributeName="opacity" to="1" begin="7.65s" dur="0.3s" fill="freeze"/></text>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="8.35s" dur="0.01s" fill="freeze"/><text x="30" y="302" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="14" fill="#3fb950" font-weight="bold">❯</text><rect x="56" y="288" width="9" height="18" fill="#2F81F7"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></rect></g>
+</svg>
