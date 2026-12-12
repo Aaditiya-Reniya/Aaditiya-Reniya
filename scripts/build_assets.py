@@ -240,6 +240,117 @@ def cards():
             s.text(x + 11, H - 30.5, t, "mono", 12, TXT); x += w + 8
         s.save(f"{slug}.svg", "", defs)
 
+# ---------- experience timeline ----------
+EXPERIENCE = [
+    {"role": "Full Stack Developer", "org": "Solmarkt", "when": "PRESENT", "where": "India", "now": True,
+     "points": ["Building India's B2B solar marketplace end to end, from database to UI",
+                "Dashboards for EPC, vendor, installer and customer roles, plus profile verification and admin tools",
+                "Moved the data layer from Firebase to MongoDB  ·  270+ merged pull requests"],
+     "tech": ["Next.js", "TypeScript", "Tailwind CSS", "MongoDB", "JWT"]},
+    {"role": "Full Stack Developer Intern", "org": "Mirani Marketing", "when": "JUL – OCT 2026", "where": "Surat", "now": False,
+     "points": ["Built and maintained features across the frontend and backend",
+                "Worked on REST APIs, database integration and responsive UI with the team"],
+     "tech": ["React", "Next.js", "Node.js", "MongoDB"]},
+]
+def experience():
+    W = 880; CX = 34; X0 = 70; CW = W - X0 - 12
+    y = 16; blocks = []
+    for e in EXPERIENCE:
+        h = 92 + len(e["points"]) * 24 + 46
+        blocks.append((y, h, e)); y += h + 20
+    H = y - 4
+    s = Svg(W, H)
+    defs = SHIMMER + (f'<linearGradient id="tl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{P3}"/><stop offset="1" stop-color="{P4}" stop-opacity="0.2"/></linearGradient>')
+    s.add(f'<line x1="{CX}" y1="26" x2="{CX}" y2="{H-20}" stroke="{LINE}" stroke-width="2"/>')
+    s.add(f'<line x1="{CX}" y1="26" x2="{CX}" y2="26" stroke="url(#tl)" stroke-width="2.5"><animate attributeName="y2" from="26" to="{H-20}" dur="1.6s" fill="freeze"/></line>')
+    for bi, (by, bh, e) in enumerate(blocks):
+        d = 0.3 + bi * 0.45
+        s.add(f'<g class="in" style="animation-delay:{d:.2f}s">')
+        s.add(f'<rect x="{X0}" y="{by}" width="{CW}" height="{bh}" rx="16" fill="{BG}"/>')
+        s.add(f'<rect x="{X0}" y="{by}" width="{CW}" height="{bh}" rx="16" fill="none" stroke="{"url(#sh)" if e["now"] else LINE}" stroke-width="1.5"/>')
+        # node
+        if e["now"]:
+            s.add(f'<circle cx="{CX}" cy="{by+36}" r="9" fill="{P3}" opacity="0.35"><animate attributeName="r" values="9;17;9" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.45;0;0.45" dur="2s" repeatCount="indefinite"/></circle>')
+        s.add(f'<circle cx="{CX}" cy="{by+36}" r="7" fill="{BG}" stroke="{P3 if e["now"] else P1}" stroke-width="2.5"/><circle cx="{CX}" cy="{by+36}" r="3" fill="{P3 if e["now"] else P1}"/>')
+        s.text(X0 + 24, by + 42, e["role"], "grotesk", 22, TXT)
+        s.text(X0 + 24, by + 68, "@ " + e["org"], "inter6", 15, P2)
+        ow = width("@ " + e["org"], "inter6", 15)
+        s.text(X0 + 24 + ow + 12, by + 68, "·  " + e["where"], "inter", 14, DIM)
+        pill = e["when"]; pw = width(pill, "mono7", 11) + len(pill) * 1 + 26
+        px = X0 + CW - 22 - pw
+        s.add(f'<rect x="{px:.1f}" y="{by+22}" width="{pw:.1f}" height="26" rx="13" fill="{P4}" fill-opacity="{0.35 if e["now"] else 0.16}" stroke="{P3 if e["now"] else P1}" stroke-opacity="0.5"/>')
+        if e["now"]:
+            s.add(f'<circle cx="{px+14:.1f}" cy="{by+35}" r="3.5" fill="{GREEN}"><animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/></circle>')
+            s.text(px + 23, by + 39, pill, "mono7", 11, TXT, 'letter-spacing="1"')
+        else:
+            s.text(px + 13, by + 39, pill, "mono7", 11, P2, 'letter-spacing="1"')
+        for i, pt in enumerate(e["points"]):
+            yy = by + 100 + i * 24
+            s.add(f'<path d="M{X0+26} {yy-9} l6 4.5 l-6 4.5" fill="none" stroke="{P3}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>')
+            s.text(X0 + 42, yy, pt, "inter", 14.5, MUTED)
+        x = X0 + 24; cy = by + bh - 40
+        for t in e["tech"]:
+            w = width(t, "mono", 12) + 22
+            s.add(f'<rect x="{x:.1f}" y="{cy}" width="{w:.1f}" height="26" rx="8" fill="{P4}" fill-opacity="0.14" stroke="{P1}" stroke-opacity="0.35"/>')
+            s.text(x + 11, cy + 17.5, t, "mono", 12, TXT); x += w + 8
+        s.add("</g>")
+    css = ".in{opacity:0;animation:in .7s cubic-bezier(.2,.8,.2,1) forwards}@keyframes in{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}"
+    s.save("experience.svg", css, defs)
+
+# ---------- education as code ----------
+CODE = [
+    [("// education.ts", "c")],
+    [("export ", "k"), ("const ", "k"), ("education", "v"), (" = [", "p")],
+    [("  {", "p")],
+    [("    degree", "a"), (": ", "p"), ('"B.Tech, Computer Science Engineering"', "s"), (",", "p")],
+    [("    school", "a"), (": ", "p"), ('"Geetanjali Institute of Technical Studies, Udaipur"', "s"), (",", "p")],
+    [("    year", "a"), (":   ", "p"), ('"2021 – 2025"', "s"), (",", "p")],
+    [("  },", "p")],
+    [("  { ", "p"), ("degree", "a"), (": ", "p"), ('"Class 12 (CBSE)"', "s"), (", ", "p"), ("school", "a"), (": ", "p"), ('"LBS Convent School, Kota"', "s"), (", ", "p"), ("year", "a"), (": ", "p"), ('"2021"', "s"), (" },", "p")],
+    [("  { ", "p"), ("degree", "a"), (": ", "p"), ('"Class 10 (CBSE)"', "s"), (", ", "p"), ("school", "a"), (": ", "p"), ('"Gujarat Public School, Vadodara"', "s"), (", ", "p"), ("year", "a"), (": ", "p"), ('"2019"', "s"), (" },", "p")],
+    [("];", "p")],
+    [],
+    [("export ", "k"), ("const ", "k"), ("certifications", "v"), (" = [", "p")],
+    [('  "L&T Internship"', "s"), (",      ", "p"), ("// industry projects & team collaboration", "c")],
+    [('  "Red Hat Training"', "s"), (",    ", "p"), ("// Linux system administration", "c")],
+    [('  "Java Certificate"', "s"), (",    ", "p"), ("// Java programming fundamentals", "c")],
+    [("];", "p")],
+]
+def education():
+    W = 880; size = 13.5; lh = 23; top = 74
+    H = top + len(CODE) * lh + 22
+    s = Svg(W, H)
+    col = {"k": P3, "v": "#93c5fd", "a": "#a5b4fc", "s": GREEN, "p": MUTED, "c": DIM}
+    s.add(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="16" fill="{BG}" stroke="{LINE}"/>')
+    s.add(f'<rect x="1" y="1" width="{W-2}" height="40" rx="16" fill="{BG2}"/><rect x="1" y="26" width="{W-2}" height="15" fill="{BG2}"/>')
+    s.add(f'<line x1="1" y1="41" x2="{W-1}" y2="41" stroke="{LINE}"/>')
+    for i, c in enumerate(["#ff5f57", "#febc2e", "#28c840"]):
+        s.add(f'<circle cx="{26+i*20}" cy="21" r="6" fill="{c}"/>')
+    # tabs
+    tx = 96
+    for name, active in [("education.ts", True), ("skills.ts", False), ("projects.ts", False)]:
+        tw = width(name, "mono", 12.5) + 30
+        if active:
+            s.add(f'<rect x="{tx}" y="8" width="{tw:.1f}" height="34" rx="8" fill="{BG}"/><rect x="{tx}" y="39" width="{tw:.1f}" height="2" fill="{P3}"/>')
+        s.text(tx + 15, 29, name, "mono", 12.5, TXT if active else DIM)
+        tx += tw + 4
+    s.add(f'<line x1="56" y1="52" x2="56" y2="{H-12}" stroke="{LINE}"/>')
+    for i, toks in enumerate(CODE):
+        y = top + i * lh
+        s.add(f'<g class="ln" style="animation-delay:{0.15 + i*0.07:.2f}s">')
+        num = str(i + 1)
+        s.text(44 - width(num, "mono", 12.5), y, num, "mono", 12.5, DIM)
+        x = 72
+        for t, k in toks:
+            s.text(x, y, t, "mono", size, col[k], 'xml:space="preserve"' + (' font-style="italic"' if k == "c" else ""))
+            x += width(t, "mono", size)
+        s.add("</g>")
+    ycur = top + (len(CODE) - 1) * lh
+    xc = 72 + width("];", "mono", size) + 2
+    s.add(f'<rect x="{xc:.1f}" y="{ycur-13}" width="8" height="17" fill="{P1}" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.5;0.5;1" dur="1s" begin="{0.15+len(CODE)*0.07:.2f}s" repeatCount="indefinite"/></rect>')
+    css = ".ln{opacity:0;animation:ln .4s ease-out forwards}@keyframes ln{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}"
+    s.save("education.svg", css)
+
 # ---------- footer ----------
 def footer():
     W, H = 880, 110
@@ -255,4 +366,4 @@ def footer():
     s.text(W/2 - width(msg, "inter6", 14)/2, 30, msg, "inter6", 14, MUTED)
     s.save("footer.svg", "", defs)
 
-header(); terminal(); stack(); cards(); footer()
+header(); terminal(); experience(); stack(); cards(); education(); footer()
