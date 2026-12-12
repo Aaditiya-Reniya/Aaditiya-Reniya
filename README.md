@@ -195,11 +195,6 @@ I'm a Full Stack Developer who enjoys turning ideas into practical, working prod
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aaditiya-Reniya&show_icons=true&hide_border=true&theme=github_dark&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aaditiya-Reniya&layout=compact&hide_border=true&theme=github_dark" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Aaditiya-Reniya&hide_border=true&theme=github-dark-blue" alt="GitHub Streak" />
 </p>
 
