@@ -147,10 +147,6 @@ I'm a Full Stack Developer who enjoys turning ideas into practical, working prod
   <img src="https://streak-stats.demolab.com?user=Aaditiya-Reniya&hide_border=true&theme=github-dark-blue" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Aaditiya-Reniya&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies" />
-</p>
-
 <details>
 <summary><b>📈 Contribution activity graph</b> (click to expand)</summary>
 <br/>
