@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="464" viewBox="0 0 880 464"><style>@font-face{font-family:JB;src:url(data:font/woff2;base64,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) format('woff2')}.ln{opacity:0;animation:ln .4s ease-out forwards}@keyframes ln{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}</style><defs></defs><rect x="1" y="1" width="878" height="462" rx="16" fill="#0d0a17" stroke="#2a1f45"/>
+<rect x="1" y="1" width="878" height="40" rx="16" fill="#151025"/><rect x="1" y="26" width="878" height="15" fill="#151025"/>
+<line x1="1" y1="41" x2="879" y2="41" stroke="#2a1f45"/>
+<circle cx="26" cy="21" r="6" fill="#ff5f57"/>
+<circle cx="46" cy="21" r="6" fill="#febc2e"/>
+<circle cx="66" cy="21" r="6" fill="#28c840"/>
+<rect x="96" y="8" width="120.0" height="34" rx="8" fill="#0d0a17"/><rect x="96" y="39" width="120.0" height="2" fill="#e879f9"/>
+<text x="111.0" y="29.0" font-family="JB" font-size="12.5" fill="#ede9fe" >education.ts</text>
+<text x="235.0" y="29.0" font-family="JB" font-size="12.5" fill="#6f6890" >skills.ts</text>
+<text x="336.5" y="29.0" font-family="JB" font-size="12.5" fill="#6f6890" >projects.ts</text>
+<line x1="56" y1="52" x2="56" y2="452" stroke="#2a1f45"/>
+<g class="ln" style="animation-delay:0.15s">
+<text x="36.5" y="74.0" font-family="JB" font-size="12.5" fill="#6f6890" >1</text>
+<text x="72.0" y="74.0" font-family="JB" font-size="13.5" fill="#6f6890" xml:space="preserve" font-style="italic">// education.ts</text>
+</g>
+<g class="ln" style="animation-delay:0.22s">
+<text x="36.5" y="97.0" font-family="JB" font-size="12.5" fill="#6f6890" >2</text>
+<text x="72.0" y="97.0" font-family="JB" font-size="13.5" fill="#e879f9" xml:space="preserve">export </text>
+<text x="128.7" y="97.0" font-family="JB" font-size="13.5" fill="#e879f9" xml:space="preserve">const </text>
+<text x="177.3" y="97.0" font-family="JB" font-size="13.5" fill="#93c5fd" xml:space="preserve">education</text>
+<text x="250.2" y="97.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve"> = [</text>
+</g>
+<g class="ln" style="animation-delay:0.29s">
+<text x="36.5" y="120.0" font-family="JB" font-size="12.5" fill="#6f6890" >3</text>
+<text x="72.0" y="120.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">  {</text>
+</g>
+<g class="ln" style="animation-delay:0.36s">
+<text x="36.5" y="143.0" font-family="JB" font-size="12.5" fill="#6f6890" >4</text>
+<text x="72.0" y="143.0" font-family="JB" font-size="13.5" fill="#a5b4fc" xml:space="preserve">    degree</text>
+<text x="153.0" y="143.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">: </text>
+<text x="169.2" y="143.0" font-family="JB" font-size="13.5" fill="#86efac" xml:space="preserve">&quot;B.Tech, Computer Science Engineering&quot;</text>
+<text x="477.0" y="143.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">,</text>
+</g>
+<g class="ln" style="animation-delay:0.43s">
+<text x="36.5" y="166.0" font-family="JB" font-size="12.5" fill="#6f6890" >5</text>
+<text x="72.0" y="166.0" font-family="JB" font-size="13.5" fill="#a5b4fc" xml:space="preserve">    school</text>
+<text x="153.0" y="166.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">: </text>
+<text x="169.2" y="166.0" font-family="JB" font-size="13.5" fill="#86efac" xml:space="preserve">&quot;Geetanjali Institute of Technical Studies, Udaipur&quot;</text>
+<text x="590.4" y="166.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">,</text>
+</g>
+<g class="ln" style="animation-delay:0.50s">
+<text x="36.5" y="189.0" font-family="JB" font-size="12.5" fill="#6f6890" >6</text>
+<text x="72.0" y="189.0" font-family="JB" font-size="13.5" fill="#a5b4fc" xml:space="preserve">    year</text>
+<text x="136.8" y="189.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">:   </text>
+<text x="169.2" y="189.0" font-family="JB" font-size="13.5" fill="#86efac" xml:space="preserve">&quot;2021 – 2025&quot;</text>
+<text x="274.5" y="189.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">,</text>
+</g>
+<g class="ln" style="animation-delay:0.57s">
+<text x="36.5" y="212.0" font-family="JB" font-size="12.5" fill="#6f6890" >7</text>
+<text x="72.0" y="212.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">  },</text>
+</g>
+<g class="ln" style="animation-delay:0.64s">
+<text x="36.5" y="235.0" font-family="JB" font-size="12.5" fill="#6f6890" >8</text>
+<text x="72.0" y="235.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">  { </text>
+<text x="104.4" y="235.0" font-family="JB" font-size="13.5" fill="#a5b4fc" xml:space="preserve">degree</text>
+<text x="153.0" y="235.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">: </text>
+<text x="169.2" y="235.0" font-family="JB" font-size="13.5" fill="#86efac" xml:space="preserve">&quot;Class 12 (CBSE)&quot;</text>
+<text x="306.9" y="235.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">, </text>
+<text x="323.1" y="235.0" font-family="JB" font-size="13.5" fill="#a5b4fc" xml:space="preserve">school</text>
+<text x="371.7" y="235.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">: </text>
+<text x="387.9" y="235.0" font-family="JB" font-size="13.5" fill="#86efac" xml:space="preserve">&quot;LBS Convent School, Kota&quot;</text>
+<text x="598.5" y="235.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">, </text>
+<text x="614.7" y="235.0" font-family="JB" font-size="13.5" fill="#a5b4fc" xml:space="preserve">year</text>
+<text x="647.1" y="235.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">: </text>
+<text x="663.3" y="235.0" font-family="JB" font-size="13.5" fill="#86efac" xml:space="preserve">&quot;2021&quot;</text>
+<text x="711.9" y="235.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve"> },</text>
+</g>
+<g class="ln" style="animation-delay:0.71s">
+<text x="36.5" y="258.0" font-family="JB" font-size="12.5" fill="#6f6890" >9</text>
+<text x="72.0" y="258.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">  { </text>
+<text x="104.4" y="258.0" font-family="JB" font-size="13.5" fill="#a5b4fc" xml:space="preserve">degree</text>
+<text x="153.0" y="258.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">: </text>
+<text x="169.2" y="258.0" font-family="JB" font-size="13.5" fill="#86efac" xml:space="preserve">&quot;Class 10 (CBSE)&quot;</text>
+<text x="306.9" y="258.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">, </text>
+<text x="323.1" y="258.0" font-family="JB" font-size="13.5" fill="#a5b4fc" xml:space="preserve">school</text>
+<text x="371.7" y="258.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">: </text>
+<text x="387.9" y="258.0" font-family="JB" font-size="13.5" fill="#86efac" xml:space="preserve">&quot;Gujarat Public School, Vadodara&quot;</text>
+<text x="655.2" y="258.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">, </text>
+<text x="671.4" y="258.0" font-family="JB" font-size="13.5" fill="#a5b4fc" xml:space="preserve">year</text>
+<text x="703.8" y="258.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">: </text>
+<text x="720.0" y="258.0" font-family="JB" font-size="13.5" fill="#86efac" xml:space="preserve">&quot;2019&quot;</text>
+<text x="768.6" y="258.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve"> },</text>
+</g>
+<g class="ln" style="animation-delay:0.78s">
+<text x="29.0" y="281.0" font-family="JB" font-size="12.5" fill="#6f6890" >10</text>
+<text x="72.0" y="281.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">];</text>
+</g>
+<g class="ln" style="animation-delay:0.85s">
+<text x="29.0" y="304.0" font-family="JB" font-size="12.5" fill="#6f6890" >11</text>
+</g>
+<g class="ln" style="animation-delay:0.92s">
+<text x="29.0" y="327.0" font-family="JB" font-size="12.5" fill="#6f6890" >12</text>
+<text x="72.0" y="327.0" font-family="JB" font-size="13.5" fill="#e879f9" xml:space="preserve">export </text>
+<text x="128.7" y="327.0" font-family="JB" font-size="13.5" fill="#e879f9" xml:space="preserve">const </text>
+<text x="177.3" y="327.0" font-family="JB" font-size="13.5" fill="#93c5fd" xml:space="preserve">certifications</text>
+<text x="290.7" y="327.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve"> = [</text>
+</g>
+<g class="ln" style="animation-delay:0.99s">
+<text x="29.0" y="350.0" font-family="JB" font-size="12.5" fill="#6f6890" >13</text>
+<text x="72.0" y="350.0" font-family="JB" font-size="13.5" fill="#86efac" xml:space="preserve">  &quot;L&amp;T Internship&quot;</text>
+<text x="217.8" y="350.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">,      </text>
+<text x="274.5" y="350.0" font-family="JB" font-size="13.5" fill="#6f6890" xml:space="preserve" font-style="italic">// industry projects &amp; team collaboration</text>
+</g>
+<g class="ln" style="animation-delay:1.06s">
+<text x="29.0" y="373.0" font-family="JB" font-size="12.5" fill="#6f6890" >14</text>
+<text x="72.0" y="373.0" font-family="JB" font-size="13.5" fill="#86efac" xml:space="preserve">  &quot;Red Hat Training&quot;</text>
+<text x="234.0" y="373.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">,    </text>
+<text x="274.5" y="373.0" font-family="JB" font-size="13.5" fill="#6f6890" xml:space="preserve" font-style="italic">// Linux system administration</text>
+</g>
+<g class="ln" style="animation-delay:1.13s">
+<text x="29.0" y="396.0" font-family="JB" font-size="12.5" fill="#6f6890" >15</text>
+<text x="72.0" y="396.0" font-family="JB" font-size="13.5" fill="#86efac" xml:space="preserve">  &quot;Java Certificate&quot;</text>
+<text x="234.0" y="396.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">,    </text>
+<text x="274.5" y="396.0" font-family="JB" font-size="13.5" fill="#6f6890" xml:space="preserve" font-style="italic">// Java programming fundamentals</text>
+</g>
+<g class="ln" style="animation-delay:1.20s">
+<text x="29.0" y="419.0" font-family="JB" font-size="12.5" fill="#6f6890" >16</text>
+<text x="72.0" y="419.0" font-family="JB" font-size="13.5" fill="#a19ac0" xml:space="preserve">];</text>
+</g>
+<rect x="90.2" y="406" width="8" height="17" fill="#a78bfa" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.5;0.5;1" dur="1s" begin="1.27s" repeatCount="indefinite"/></rect></svg>
