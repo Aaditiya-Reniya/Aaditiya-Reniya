@@ -1,0 +1,4 @@
+# Keep the profile build script out of language stats
+scripts/** linguist-vendored
+assets/** linguist-vendored
+profile-3d-contrib/** linguist-vendored
