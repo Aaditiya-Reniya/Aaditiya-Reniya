@@ -1,0 +1,43 @@
+name: Build Profile Assets
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/build_assets.py"
+      - ".github/workflows/build-assets.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install font tools
+        run: pip install fonttools brotli
+
+      - name: Download fonts
+        run: |
+          mkdir -p /tmp/fonts && cd /tmp/fonts
+          base=https://raw.githubusercontent.com/google/fonts/main/ofl
+          curl -sSfL -o "SpaceGrotesk[wght].ttf" "$base/spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf"
+          curl -sSfL -o "Inter[opsz,wght].ttf" "$base/inter/Inter%5Bopsz,wght%5D.ttf"
+          curl -sSfL -o "JetBrainsMono[wght].ttf" "$base/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf"
+
+      - name: Build SVGs
+        run: python scripts/build_assets.py /tmp/fonts
+
+      - name: Commit and push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add assets
+          if git commit -m "Rebuild profile assets"; then git push; fi
