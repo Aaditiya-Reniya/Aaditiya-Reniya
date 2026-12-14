@@ -314,7 +314,7 @@ CODE = [
     [("export ", "k"), ("const ", "k"), ("certifications", "v"), (" = [", "p")],
     [('  "L&T Internship"', "s"), (",      ", "p"), ("// industry projects & team collaboration", "c")],
     [('  "Red Hat Training"', "s"), (",    ", "p"), ("// Linux system administration", "c")],
-    [('  "Java Certificate"', "s"), (",    ", "p"), ("// Java programming fundamentals", "c")],
+    [('  "Java Programming"', "s"), (",    ", "p"), ("// MSME-TDC, Govt. of India · 2023", "c")],
     [("];", "p")],
 ]
 def education():
